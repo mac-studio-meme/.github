@@ -15,6 +15,6 @@ Use the browser tools at Mac Studio or explore the open-source interpreter, lang
 ## Featured Repositories
 
 <p align="center">
-<a href="https://github.com/mac-studio-meme/mac"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mac-studio-meme/.github/main/profile/cards/mac-dark.svg"><img src="https://raw.githubusercontent.com/mac-studio-meme/.github/main/profile/cards/mac-light.svg" alt="Mac language: An interpreter where memes are first-class values" width="48%"></picture></a>
+<a href="https://github.com/mac-studio-meme/mac"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mac-studio-meme/.github/main/profile/cards/mac-dark.svg?v=3fd97c6"><img src="https://raw.githubusercontent.com/mac-studio-meme/.github/main/profile/cards/mac-light.svg?v=3fd97c6" alt="Mac language: An interpreter where memes are first-class values" width="48%"></picture></a>
 </p>
 
